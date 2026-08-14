@@ -1,7 +1,7 @@
 from langchain_community.document_loaders import PDFPlumberLoader
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 
-file_path = "D:/_Develop/BackEnd/Pyhon/AI Agent Study/langchain_study_05/src/ARK_INNOVATION_ETF_ARKK_HOLDINGS.pdf"
+file_path = "./src/ARK_INNOVATION_ETF_ARKK_HOLDINGS.pdf"
 loader = PDFPlumberLoader(file_path)
 
 docs = loader.load()

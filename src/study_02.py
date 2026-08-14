@@ -7,7 +7,7 @@
 import pprint
 from langchain_community.document_loaders import PyMuPDFLoader
 
-file_path = "D:/_Develop/BackEnd/Pyhon/AI Agent Study/langchain_study_05/src/ARK_INNOVATION_ETF_ARKK_HOLDINGS.pdf"
+file_path = "./src/ARK_INNOVATION_ETF_ARKK_HOLDINGS.pdf"
 loader = PyMuPDFLoader(file_path)
 
 docs = loader.load()

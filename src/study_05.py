@@ -34,7 +34,7 @@ cached_embedder = CacheBackedEmbeddings.from_bytes_store(
     namespace=underlying_embeddings.model   # 충돌 방지용 이름표
 )
 
-file_path = "D:/_Develop/BackEnd/Pyhon/AI Agent Study/langchain_study_05/src/ARK_INNOVATION_ETF_ARKK_HOLDINGS.pdf"
+file_path = "./src/ARK_INNOVATION_ETF_ARKK_HOLDINGS.pdf"
 loader = PDFPlumberLoader(file_path)
 
 docs = loader.load()
